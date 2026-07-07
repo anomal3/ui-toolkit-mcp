@@ -26,7 +26,7 @@ Built with the official [`@modelcontextprotocol/sdk`](https://github.com/modelco
 Clone and install dependencies:
 
 ```bash
-git clone https://github.com/<your-username>/ui-toolkit-mcp.git
+git clone https://github.com/anomal3/ui-toolkit-mcp.git
 cd ui-toolkit-mcp
 npm install
 ```
@@ -70,7 +70,7 @@ fetch/run the repo on demand (requires `git` and `npm` on PATH):
   "mcpServers": {
     "ui-toolkit": {
       "command": "npx",
-      "args": ["-y", "github:<your-username>/ui-toolkit-mcp"]
+      "args": ["-y", "github:anomal3/ui-toolkit-mcp"]
     }
   }
 }

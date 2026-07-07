@@ -10,7 +10,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/<your-username>/ui-toolkit-mcp.git"
+    "url": "https://github.com/anomal3/ui-toolkit-mcp.git"
   },
   "keywords": ["mcp", "model-context-protocol", "shadcn", "logo", "svg", "lmstudio", "ui"],
   "engines": {
