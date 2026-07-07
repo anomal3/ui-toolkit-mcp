@@ -1,0 +1,23 @@
+{
+  "name": "ui-toolkit-mcp",
+  "version": "1.0.0",
+  "description": "Local, free MCP server: brand logo search (svgl.app) + shadcn/ui component search & source lookup (ui.shadcn.com registry). No API key, no login, no paid tier.",
+  "type": "module",
+  "bin": {
+    "ui-toolkit-mcp": "index.js"
+  },
+  "main": "index.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/<your-username>/ui-toolkit-mcp.git"
+  },
+  "keywords": ["mcp", "model-context-protocol", "shadcn", "logo", "svg", "lmstudio", "ui"],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.24.2"
+  }
+}
